@@ -8,6 +8,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-12-04
+
 ### Changed
 
 - Trigger Nextflow configuration tests with `pull_request` instead of `pull_request_target`
@@ -71,4 +73,5 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 [1.4.2]: https://github.com/TheBoutrosLab/pipeline-calculate-mtDNA-CopyNumber/compare/v1.4.1...v1.4.2
 [2.0.0]: https://github.com/TheBoutrosLab/pipeline-calculate-mtDNA-CopyNumber/compare/v1.4.2...v2.0.0
 [2.1.0]: https://github.com/TheBoutrosLab/pipeline-calculate-mtDNA-CopyNumber/compare/v2.0.0...v2.1.0
-[unreleased]: https://github.com/TheBoutrosLab/pipeline-calculate-mtDNA-CopyNumber/compare/v2.1.0...HEAD
+[2.1.1]: https://github.com/TheBoutrosLab/pipeline-calculate-mtDNA-CopyNumber/compare/v2.1.0...v2.1.1
+[unreleased]: https://github.com/TheBoutrosLab/pipeline-calculate-mtDNA-CopyNumber/compare/v2.1.1...HEAD
